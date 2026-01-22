@@ -1,0 +1,63 @@
+body {
+    background-image: url(bg.jpg);
+    margin: 20px;
+    font-size: 25px;
+    font-family: 'Indie Flower', cursive;     
+}
+
+h1 {
+    font-size: 45px;
+    font-family: "Playwrite GB J Guides", cursive; 
+    font-style: italic; 
+}
+
+#speechText {
+    position: absolute; 
+    top: 20px;      
+    left: 20px; 
+    width: 260px;
+    max-height: 80%;   
+    color: black;
+    font-family: 'Indie Flower', cursive;     
+    color: black;                   
+    font-size: 35px;
+    line-height: 1.2em; 
+    word-wrap: break-word;  
+}
+
+.button-container {
+    display: flex;
+    font-family: 'Courier New', Courier, monospace;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 40px;
+}
+
+.journal {
+    justify-content: center;
+}
+
+.button {
+    padding: 15px 25px;
+    font-size: 24px;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+    background-color: #e44326;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #9f1c1c;
+}   
+
+.button:active {
+    box-shadow: 0 5px #6d1111;
+    transform: translateY(4px);}
+    
+.button-container {
+        text-align: center;
+        margin: 40px 0;
+        }
+
+img:hover {transform: scale(1.05);}

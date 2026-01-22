@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Browse through</title>
+        <link rel="stylesheet" href="styles.css">
+       
+    </head>
+    <body>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+        body {
+        background-image: url(bg.jpg);
+        margin: 20px;
+        font-size: 25px;
+        align-items: center;
+        font-family: 'Indie Flower', cursive;     
+        }
+
+        p {
+        display: flex;
+        justify-content: center;  
+        align-items: top;
+        font: 'Indie Flowers', cursive;   
+        height: 100vh;          
+        font-size: 40px;
+        }
+
+        .flex {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        min-height: 400px;
+        padding: 20px;
+        position: relative;
+        }
+
+          .flex img {
+        max-width: 100%; 
+        min-width: none; 
+        max-height: 300px;
+        cursor: grab;
+        position: relative; 
+    }
+
+    .flex img:active {
+        cursor: grabbing;
+    }
+
+        .draggable {
+        cursor:grab;
+        }
+    </style>
+
+    <div class="flex">
+            <img class="image draggable" src="jan1.PNG" alt="jan">
+            <img class="image draggable" src="feb.PNG" alt="feb">
+            <img class="image draggable" src="march.PNG" alt="march">
+            <img class="image draggable" src="april.png" alt="april">
+            <img class="image draggable" src="may.png" alt="may">
+            <img class="image draggable" src="june.png" alt="june">
+            <img class="image draggable" src="july.png" alt="july">
+            <img class="image draggable" src="aug.jpg" alt="aug">
+            <img class="image draggable" src="sep.png" alt="sep">
+            <img class="image draggable" src="oct.png" alt="oct">
+            <img class="image draggable" src="nov.png" alt="nov">
+            <img class="image draggable" src="december.png" alt="dec">
+
+        </div>
+    
+
+    <script src="scripts.js"></script>
+
+    <p> This website is a digital imitation of my physical sketchbook. It transforms the experience of flipping through pages into a virtual interaction. By limiting the viewers' access to my work by month, the project dives into how we experience personal work, creating constraints similar to time limits or the order of images inside a physical sketchbook. The user is invited to think about how digital technology both expands and restricts access, and how interactions with personal creative work can feel structured or controlled. 
+</p>
+
+
+</body>
+</html>
